@@ -3,3 +3,5 @@
 __pycache__/
 *.pyc
 data/samples/
+data/app.db
+data/uploads/
