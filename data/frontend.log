@@ -1,0 +1,25 @@
+
+> frontend@1.0.0 dev
+> vite --host 0.0.0.0 --port 5173 --host 0.0.0.0
+
+
+  VITE v8.4.2  ready in 5293 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://10.0.10.229:5173/  eth0
+5:39:53 PM [vite] http proxy error: /api/stats
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+5:39:53 PM [vite] http proxy error: /api/documents
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+5:39:56 PM [vite] http proxy error: /api/documents
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+5:39:56 PM [vite] http proxy error: /api/stats
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
