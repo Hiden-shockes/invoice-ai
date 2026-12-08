@@ -5,3 +5,4 @@ __pycache__/
 data/samples/
 data/app.db
 data/uploads/
+data/server.log
